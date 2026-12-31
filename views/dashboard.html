@@ -60,14 +60,12 @@
             box-shadow: 0 4px 10px rgba(37, 99, 235, 0.12);
         }
 
-        @media (max-width:360px){
+        @media (max-width:480px){
             .summary{
-                display: flex;
-                flex-direction: column;
-                align-items: center;
-                justify-content: center;
+                grid-template-columns: 1fr;
                 width: 90%;
-                height: 10%;
+                margin-left: auto;
+                margin-right: auto;
             }
         }
 
@@ -179,11 +177,6 @@
             background: #93c5fd;
         }
 
-        @media (max-width: 650px) {
-            .summary {
-                grid-template-columns: 1fr;
-            }
-        }
         .summary-box {
             cursor: pointer;
             
