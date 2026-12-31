@@ -322,7 +322,7 @@ function expenseModal(){
 
 //function to send data in income modal 
 async function sendData2(intake){
-    const response=await fetch("/dashboard/income",{
+    const response=await fetch("/income",{
         method:"POST",
 
         headers:{"Content-Type":"application/json"},
@@ -334,7 +334,7 @@ async function sendData2(intake){
 
         if(data.success){
 
-            window.alert("Added expense");
+            window.alert("Added Income");
         
     }else{
         window.alert("Failed to add expense");
