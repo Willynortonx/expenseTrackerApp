@@ -9,7 +9,7 @@ const  express=require("express");
 const cors=require("cors");
 const router=require("./routes/userRoutes");
 
-
+const PORT = process.env.PORT || 8080;
 //test functi0n
 
 async function testDB() {
@@ -34,8 +34,8 @@ app.use(express.json());
 
 app.use("/",router);
 
-app.listen(8080,()=>{
-    console.log("Server Running at http://localhost:8080");
+app.listen(PORT,()=>{
+    console.log(`Server Running at ${PORT}`);
 });
 
 testDB();
