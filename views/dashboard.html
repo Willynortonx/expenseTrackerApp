@@ -269,7 +269,7 @@
 
 //function to send data in expense modal 
 async function sendData(intake){
-    const response=await fetch("/expense",{
+    const response=await fetch("/dashboard/expense",{
         method:"POST",
 
         headers:{"Content-Type":"application/json"},
