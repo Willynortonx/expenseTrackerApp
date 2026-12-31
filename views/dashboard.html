@@ -322,7 +322,7 @@ function expenseModal(){
 
 //function to send data in income modal 
 async function sendData2(intake){
-    const response=await fetch("/income",{
+    const response=await fetch("dashboard/income",{
         method:"POST",
 
         headers:{"Content-Type":"application/json"},
@@ -371,7 +371,7 @@ function incomeModal(){
 
 
 async function retriveData(){
-    const response= await fetch("/data",{
+    const response= await fetch("dashboard/data",{
         method:"GET"
 
     })
