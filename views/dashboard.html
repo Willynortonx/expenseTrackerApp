@@ -258,7 +258,7 @@
 
 //function to send data in expense modal 
 async function sendData(intake){
-    const response=await fetch("http://localhost:8080/dashboard/expense",{
+    const response=await fetch("/expense",{
         method:"POST",
 
         headers:{"Content-Type":"application/json"},
@@ -311,7 +311,7 @@ function expenseModal(){
 
 //function to send data in income modal 
 async function sendData2(intake){
-    const response=await fetch("http://localhost:8080/dashboard/income",{
+    const response=await fetch("/dashboard/income",{
         method:"POST",
 
         headers:{"Content-Type":"application/json"},
@@ -360,7 +360,7 @@ function incomeModal(){
 
 //function to retrive income,expense and balance from the database
 async function retriveData(){
-    const response= await fetch("http://localhost:8080/data",{
+    const response= await fetch("/data",{
         method:"GET"
 
     })
