@@ -6,9 +6,7 @@ exports.getDashboard=(req,res)=>{
     res.sendFile(path.join(__dirname,"..","views","dashboard.html"));
 }
 
-async function checkNegativeExpense(){
 
-}
 
 // add expense function
 exports.addExpense=async(req,res,)=>{
@@ -24,9 +22,6 @@ exports.addExpense=async(req,res,)=>{
             })
 
         }
-
-        let check=await checkNegativeExpense();
-        console.log("Check value",check);
 
         const sql=`INSERT INTO expenses (description,amount,quantity) VALUES($1,$2,$3)`;
 
